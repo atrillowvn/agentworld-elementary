@@ -26,14 +26,10 @@
 - `l1/index.html` + `cn/l1/index.html` — level page (EN+CN)
 - 11 articles, EN+CN (22 pages):
   - `l1/write-email-send-as-is/`
-  - `l1/quote-proposal-30-minutes/`
   - `l1/post-idea-to-published/`
-  - `l1/meeting-notes-to-todos/`
   - `l1/summarise-long-article/`
   - `l1/edit-tone-length-one-line/`
   - `l1/messy-data-to-table/`
-  - `l1/customer-reply-templates/`
-  - `l1/resume-self-introduction/`
   - `l1/one-draft-many-posts/`
   - `l1/build-prompt-library/`
 - Level extras, EN+CN:
@@ -44,9 +40,9 @@
 - `favicon.svg` — copied from `out/favicon.svg` (2026-12-30 fix: the split
   used to omit it, so the live subdomain 404'd on `/favicon.svg`)
 
-Link rewrites applied by the split (326 kept in-repo, 250
+Link rewrites applied by the split (222 kept in-repo, 178
 pointed at the hub, 2 pointed at the next subdomain door,
-112 canonical/hreflang URLs moved to this subdomain):
+80 canonical/hreflang URLs moved to this subdomain):
 own-level links stay relative inside this folder; every other level,
 `about` / `contact` / `disclosure` and the hub home link to
 `https://agentworld.top/...`; the next-door link points at the next level's
@@ -91,8 +87,6 @@ subdomain (`https://<next>.agentworld.top/`).
 - No team members connected yet (BOSS finds partners offline).
 - The 7 out-of-range articles found 2026-12-30 (L1 quote/proposal, meeting
   notes, customer replies, résumé; L3 customer reminders, invoice reminders,
-  work reports) still sit at their L1/L3 URLs — the physical move to L5
-  needs BOSS's decision; their related/next links no longer surface them
-  from the wrong levels.
-
-Live: https://elementary.agentworld.top/ (Cloudflare Pages, deployed 2026-12-30)
+  work reports) were physically moved to L5 on 2026-12-30 (BOSS approved);
+  they now live at their L5 URLs with a moved-from notice, and the old
+  L1/L3 URLs 301-redirect to them (hub `_redirects`).
